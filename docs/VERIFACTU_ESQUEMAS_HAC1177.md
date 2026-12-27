@@ -156,9 +156,13 @@ Consecuencia de diseño: la generación de registros es **secuencial y serializa
   registro local no se modifica jamás; la subsanación es un nuevo envío conforme al
   mecanismo previsto en las validaciones de sede.
 - **Renuncia a VERI*FACTU**: cumplimentando `FechaFinVeriFactu` en la cabecera de un
-  envío antes de fin del año natural (art. 16.5 RRSIF: la opción vincula al menos
-  hasta fin del año natural del primer envío efectivo). Antes del 1/7/2027 rige el
-  periodo de pruebas (nota AEAT): los envíos de prueba no vinculan.
+  envío antes de fin del año natural (art. 16.5 RRSIF). Una vez exigible la adaptación,
+  la opción vincula al menos hasta fin del año natural del primer envío efectivo.
+  Antes del 6/10/2028, periodo de pruebas del RRSIF, la [AEAT](https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-objeto.html)
+  permite dejar de utilizar VERI*FACTU sin esa permanencia anual. Las pruebas técnicas
+  se realizan con datos sintéticos en el entorno de pruebas; las facturas reales
+  emitidas en producción conservan sus efectos fiscales. Véase el §1.2 de
+  `TPV_ACUATPV_consideraciones.md`.
 
 ## 8. Registro de eventos (art. 9) y firma (art. 14) — SOLO modo NO VERI*FACTU
 
